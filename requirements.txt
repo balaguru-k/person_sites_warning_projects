@@ -1,0 +1,28 @@
+# Face Alert System - Requirements
+# Install with: pip install -r requirements.txt
+
+# Core ML / CV
+ultralytics>=8.2.0          # YOLOv8 (includes ByteTrack)
+deepface>=0.0.93            # FaceNet512 face embeddings
+opencv-python>=4.9.0        # Camera capture & image processing
+numpy>=1.24.0               # Numerical ops
+
+# Frontend
+streamlit>=1.35.0           # Web UI
+
+# Email (Twilio SendGrid)
+sendgrid>=6.11.0            # Twilio's email API (SendGrid)
+
+# Database
+# sqlite3 is built into Python - no install needed
+
+# Image processing
+Pillow>=10.0.0              # PIL Image for Streamlit display
+
+# Optional: SMTP fallback (built into Python)
+# No additional install needed for smtplib
+
+# Optional: GPU acceleration (uncomment if CUDA available)
+# torch>=2.0.0              # Included by ultralytics
+# torchvision>=0.15.0
+twilio>=8.0.0
